@@ -13,3 +13,7 @@ venv/
 
 .DS_Store
 .idea/
+
+lab4_outputs/
+
+lab4_data/
